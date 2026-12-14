@@ -5,11 +5,11 @@
 
 > **Submission links**
 >
-> - **Live app:** pending GitHub Pages deployment
+> - **Live app:** [Open HELIOS](https://gtb07.github.io/helios-iaib-2026/)
+> - **Source repository:** [GTB07/helios-iaib-2026](https://github.com/GTB07/helios-iaib-2026)
 > - **Explanation video:** pending unlisted upload
-> - **Source repository:** this public GitHub repository
 >
-> The app is fully static: once deployed, the live link does not depend on any laptop or local server.
+> The app is fully static: the live link does not depend on any laptop or local server.
 
 HELIOS is a friendly, local-first study planner built for the **IAIB 2026** submission. It turns a week of study sessions into a winding study trail, a diagram of your revision landscape, goal progress, revision signals and a searchable study log. There is no account, server or database — everything lives in the browser.
 
@@ -270,16 +270,11 @@ Local end-to-end QA exercises the once-per-session entrance and its skip path, a
 
 ## Deployment
 
-The app is a static Vite build. Deployment is handled by **GitHub Pages** using `.github/workflows/pages.yml`; the workflow installs dependencies, runs the unit tests, lints, builds, and deploys `dist/` on every push to `main`.
+The public app is live at **[https://gtb07.github.io/helios-iaib-2026/](https://gtb07.github.io/helios-iaib-2026/)** and the source is public at **[github.com/GTB07/helios-iaib-2026](https://github.com/GTB07/helios-iaib-2026)**.
 
-The production build uses a relative asset base, so it works at a project URL such as `https://<github-username>.github.io/helios-iaib-2026/` without hard-coded root paths. The favicon is relative for the same reason.
+Deployment is handled by **GitHub Pages** using `.github/workflows/pages.yml`; the workflow installs dependencies, runs the unit tests, lints, builds, and deploys `dist/` on every push to `main`. The Pages source is **GitHub Actions**, so there is no committed build output or manual deployment step.
 
-One-time GitHub Pages setup:
-
-1. Create a **public** GitHub repository named `helios-iaib-2026`.
-2. Push this project to `main`.
-3. Open **Settings → Pages → Build and deployment** and set **Source** to **GitHub Actions**.
-4. Let the **Deploy to GitHub Pages** workflow finish, then test the generated URL in an incognito window.
+The production build uses a relative asset base, so it works at the project URL without hard-coded root paths. The favicon is relative for the same reason.
 
 No server, database, environment variables or API keys are required. The public link stays live while the repository and Pages site remain public, independently of the laptop used for development.
 
