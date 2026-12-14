@@ -1,3 +1,11 @@
+# Local environment and credential files
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+
 # Local preview helper and submission archive (not part of the app source)
 start-helios-preview.vbs
 *.zip

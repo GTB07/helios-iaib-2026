@@ -1,7 +1,7 @@
 import fs from 'node:fs'
 import { chromium } from 'playwright'
 
-fs.mkdirSync('docs', { recursive: true })
+fs.mkdirSync('docs/screenshots', { recursive: true })
 
 const browser = await chromium.launch({
   headless: true,
@@ -37,7 +37,7 @@ await introPage.goto('http://127.0.0.1:4173', { waitUntil: 'domcontentloaded' })
 await introPage.waitForSelector('.intro-curtain')
 await introPage.waitForTimeout(3200)
 await introPage.screenshot({
-  path: 'docs/intro-desktop.jpg',
+  path: 'docs/screenshots/intro-desktop.jpg',
   type: 'jpeg',
   quality: 84,
 })
@@ -65,7 +65,7 @@ await page.evaluate(() => localStorage.clear())
 await setPageTheme(page, 'light')
 
 await page.screenshot({
-  path: 'docs/overview-desktop.jpg',
+  path: 'docs/screenshots/overview-desktop.jpg',
   type: 'jpeg',
   quality: 84,
   fullPage: true,
@@ -75,7 +75,7 @@ await page.locator('.nav-tab').filter({ hasText: 'Coach' }).click()
 await page.waitForSelector('.learning-map')
 await page.waitForTimeout(900)
 await page.screenshot({
-  path: 'docs/coach-desktop.jpg',
+  path: 'docs/screenshots/coach-desktop.jpg',
   type: 'jpeg',
   quality: 84,
   fullPage: true,
@@ -84,7 +84,7 @@ await page.addStyleTag({
   content: '.site-header { position: absolute !important; }',
 })
 await page.locator('.learning-map').screenshot({
-  path: 'docs/learning-map-desktop.jpg',
+  path: 'docs/screenshots/learning-map-desktop.jpg',
   type: 'jpeg',
   quality: 88,
 })
@@ -93,7 +93,7 @@ await page.locator('.nav-tab').filter({ hasText: 'This week' }).click()
 await page.waitForSelector('.trail-panel')
 await setPageTheme(page, 'dark')
 await page.screenshot({
-  path: 'docs/overview-dark.jpg',
+  path: 'docs/screenshots/overview-dark.jpg',
   type: 'jpeg',
   quality: 84,
   fullPage: true,
@@ -102,7 +102,7 @@ await page.locator('.nav-tab').filter({ hasText: 'Coach' }).click()
 await page.waitForSelector('.learning-map')
 await page.waitForTimeout(900)
 await page.screenshot({
-  path: 'docs/coach-dark.jpg',
+  path: 'docs/screenshots/coach-dark.jpg',
   type: 'jpeg',
   quality: 84,
   fullPage: true,
@@ -111,7 +111,7 @@ await page.addStyleTag({
   content: '.site-header { position: absolute !important; }',
 })
 await page.locator('.learning-map').screenshot({
-  path: 'docs/learning-map-dark.jpg',
+  path: 'docs/screenshots/learning-map-dark.jpg',
   type: 'jpeg',
   quality: 88,
 })
@@ -130,13 +130,13 @@ await mobilePage.goto('http://127.0.0.1:4173', { waitUntil: 'networkidle' })
 await mobilePage.evaluate(() => localStorage.clear())
 await setPageTheme(mobilePage, 'light')
 await mobilePage.screenshot({
-  path: 'docs/overview-mobile.jpg',
+  path: 'docs/screenshots/overview-mobile.jpg',
   type: 'jpeg',
   quality: 84,
 })
 await setPageTheme(mobilePage, 'dark')
 await mobilePage.screenshot({
-  path: 'docs/overview-mobile-dark.jpg',
+  path: 'docs/screenshots/overview-mobile-dark.jpg',
   type: 'jpeg',
   quality: 84,
 })
