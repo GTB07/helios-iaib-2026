@@ -7,7 +7,7 @@
 >
 > - **Live app:** [Open HELIOS](https://gtb07.github.io/helios-iaib-2026/)
 > - **Source repository:** [GTB07/helios-iaib-2026](https://github.com/GTB07/helios-iaib-2026)
-> - **Explanation video:** pending unlisted upload
+> - **Explanation video:** [Watch on YouTube](https://youtu.be/vGPRR3FeBbg)
 >
 > The app is fully static: the live link does not depend on any laptop or local server.
 
